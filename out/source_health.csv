@@ -1,7 +1,6 @@
 employer,provider,ok,raw,matching,error
-SOCOTEC,smartrecruiters,True,1,1,
-PMA Consultants,lever,True,35,3,
 CAI,lever,True,91,0,
+SOCOTEC,smartrecruiters,True,1,1,
 Klaviyo,greenhouse,True,0,0,
 Klaviyo Campus,greenhouse,True,0,0,
 Wheel,ashby,True,1,0,
@@ -9,17 +8,18 @@ InterSystems,greenhouse,True,0,0,
 AHEAD,lever,True,107,0,
 Lincoln Property Company,greenhouse,True,0,0,
 Real Chemistry,greenhouse,True,0,0,
-Preload,greenhouse,True,1,0,
 Jukebox Health,greenhouse,True,2,0,
 New Leaf Energy,greenhouse,True,2,2,
+Preload,greenhouse,True,1,0,
+Anduril Industries,greenhouse,False,0,0,Unterminated string starting at: line 1 column 39949031 (char 39949030)
 ezCater,greenhouse,True,0,0,
-Anduril Industries,greenhouse,False,0,0,Unterminated string starting at: line 1 column 39952834 (char 39952833)
-FormativGroup,greenhouse,True,0,0,
 Apex Companies,greenhouse,True,4,2,
-Verista,greenhouse,True,1,1,
+FormativGroup,greenhouse,True,0,0,
+AECOM,smartrecruiters,True,12,1,
 Bamboo Health,greenhouse,False,0,0,HTTP Error 404: Not Found
-Toast,greenhouse,True,0,0,
+Verista,greenhouse,True,1,1,
 Syner-G,greenhouse,True,4,2,
+Toast,greenhouse,True,0,0,
 Datadog,greenhouse,True,0,0,
 Samsara,greenhouse,True,0,0,
 Anthropic,greenhouse,True,0,0,
@@ -28,84 +28,83 @@ Aledade,greenhouse,False,0,0,HTTP Error 404: Not Found
 Ginkgo Bioworks,greenhouse,True,0,0,
 Freenome,greenhouse,True,0,0,
 Formation Bio,greenhouse,True,0,0,
+Notion,greenhouse,False,0,0,HTTP Error 404: Not Found
 Scale AI,greenhouse,True,0,0,
 Maven Clinic,greenhouse,True,0,0,
-Notion,greenhouse,False,0,0,HTTP Error 404: Not Found
-AECOM,smartrecruiters,True,12,1,
+OpenAI,greenhouse,False,0,0,HTTP Error 404: Not Found
 Miro,greenhouse,False,0,0,HTTP Error 404: Not Found
 Figma,greenhouse,True,0,0,
-OpenAI,greenhouse,False,0,0,HTTP Error 404: Not Found
 Ramp,greenhouse,True,0,0,
 Vanta,greenhouse,False,0,0,HTTP Error 404: Not Found
 Robinhood,greenhouse,True,0,0,
 Postman,greenhouse,False,0,0,HTTP Error 404: Not Found
+Braze,greenhouse,True,0,0,
 Asana,greenhouse,True,0,0,
 Attentive,greenhouse,True,0,0,
-Braze,greenhouse,True,0,0,
 Wiz,greenhouse,False,0,0,HTTP Error 404: Not Found
-Eversource,greenhouse,False,0,0,HTTP Error 404: Not Found
 Celonis,greenhouse,True,0,0,
+Eversource,greenhouse,False,0,0,HTTP Error 404: Not Found
 Airtable,greenhouse,True,0,0,
 ClickUp,greenhouse,False,0,0,HTTP Error 404: Not Found
 SoFi,greenhouse,True,0,0,
-Zero RFI,ashby,True,3,0,
 Alma,greenhouse,False,0,0,HTTP Error 404: Not Found
+Zero RFI,ashby,True,3,0,
 Pointr,ashby,True,12,0,
+WHOOP,ashby,True,66,0,
 BuildingWorks,ashby,True,2,0,
 Linear,ashby,True,31,0,
-WHOOP,ashby,True,66,0,
 Mercury,ashby,True,0,0,
+Harvey,ashby,True,324,0,
 Retool,ashby,False,0,0,HTTP Error 404: Not Found
 Modal,ashby,True,73,0,
 Perplexity,ashby,True,155,0,
-Harvey,ashby,True,324,0,
 Clerk,ashby,True,2,0,
 Replit,ashby,True,31,0,
 Watershed,ashby,True,39,0,
-Ramp,ashby,True,175,0,
 Figma,ashby,False,0,0,HTTP Error 404: Not Found
+Ramp,ashby,True,175,0,
 Notion,ashby,True,174,0,
 Ramp Health,ashby,False,0,0,HTTP Error 404: Not Found
 Rillet,ashby,True,46,0,
 Vercel,ashby,True,0,0,
 Coda,ashby,False,0,0,HTTP Error 404: Not Found
 Rippling,ashby,False,0,0,HTTP Error 404: Not Found
-ElevenLabs,ashby,True,64,0,
+ElevenLabs,ashby,True,63,0,
 Grammarly,ashby,False,0,0,HTTP Error 404: Not Found
 Cursor,ashby,False,0,0,HTTP Error 404: Not Found
 Plaid,ashby,True,123,0,
+PMA Consultants,lever,True,35,3,
 Brex,ashby,False,0,0,HTTP Error 404: Not Found
 Superhuman,ashby,False,0,0,HTTP Error 404: Not Found
 Catalant,lever,False,0,0,HTTP Error 404: Not Found
 Handshake,lever,False,0,0,HTTP Error 404: Not Found
-Solar Landscape,lever,True,15,0,
 Locus Robotics,lever,False,0,0,HTTP Error 404: Not Found
-Formlabs,lever,False,0,0,HTTP Error 404: Not Found
-Benchling,lever,False,0,0,HTTP Error 404: Not Found
+Solar Landscape,lever,True,15,0,
 Cloudflare,lever,False,0,0,HTTP Error 404: Not Found
 Muck Rack,lever,False,0,0,HTTP Error 404: Not Found
-HqO,lever,False,0,0,HTTP Error 404: Not Found
+Benchling,lever,False,0,0,HTTP Error 404: Not Found
+Formlabs,lever,False,0,0,HTTP Error 404: Not Found
 CarGurus,lever,False,0,0,HTTP Error 404: Not Found
 Aptiv,lever,False,0,0,HTTP Error 404: Not Found
 Charles River,lever,False,0,0,HTTP Error 404: Not Found
+HqO,lever,False,0,0,HTTP Error 404: Not Found
 Gong,lever,False,0,0,HTTP Error 404: Not Found
-Canva,lever,False,0,0,HTTP Error 404: Not Found
 Zapier,lever,False,0,0,HTTP Error 404: Not Found
 Sourcegraph,lever,False,0,0,HTTP Error 404: Not Found
-Calendly,lever,False,0,0,HTTP Error 404: Not Found
+Canva,lever,False,0,0,HTTP Error 404: Not Found
 G2,lever,False,0,0,HTTP Error 404: Not Found
 LaunchDarkly,lever,False,0,0,HTTP Error 404: Not Found
 Webflow,lever,False,0,0,HTTP Error 404: Not Found
+Calendly,lever,False,0,0,HTTP Error 404: Not Found
+Iterable,lever,False,0,0,HTTP Error 404: Not Found
 Aurora,lever,False,0,0,HTTP Error 404: Not Found
 Turner & Townsend,smartrecruiters,True,0,0,
-Carbon Health,lever,False,0,0,HTTP Error 404: Not Found
 Ramboll,smartrecruiters,True,0,0,
-Iterable,lever,False,0,0,HTTP Error 404: Not Found
 Bosch,smartrecruiters,True,0,0,
 Publicis Groupe,smartrecruiters,True,0,0,
 Bureau Veritas,smartrecruiters,True,0,0,
-Visa,smartrecruiters,True,0,0,
 Alphabe Insight,smartrecruiters,True,2,2,
+Visa,smartrecruiters,True,0,0,
 WSP,smartrecruiters,True,0,0,
 GHD,smartrecruiters,True,0,0,
 Colliers,smartrecruiters,True,0,0,
@@ -115,6 +114,7 @@ Epsilon,smartrecruiters,True,0,0,
 Robert Bosch,smartrecruiters,True,0,0,
 Capgemini,smartrecruiters,True,0,0,
 AECOM,smartrecruiters,True,0,0,
+Carbon Health,lever,False,0,0,HTTP Error 404: Not Found
 The Wonderful Company,smartrecruiters,True,0,0,
 Veolia,smartrecruiters,True,1,1,
 Cushman Wakefield,smartrecruiters,True,0,0,
@@ -125,39 +125,39 @@ Airtable,ashby,False,0,0,HTTP Error 404: Not Found
 Remotive US Remote,remotive,True,0,0,
 Alma,ashby,True,4,0,
 Attentive,ashby,False,0,0,HTTP Error 404: Not Found
-Benchling,ashby,True,54,0,
 Carbon Health,ashby,True,0,0,
+Benchling,ashby,True,54,0,
 ClickUp,ashby,True,37,0,
 Cohere,ashby,True,139,0,
-Formenergy,ashby,True,164,0,
+Formenergy,ashby,True,163,0,
 G2,ashby,True,39,0,
-Handshake,ashby,True,82,0,
 Hatch,ashby,True,4,0,
+Handshake,ashby,True,82,0,
 LaunchDarkly,ashby,True,0,0,
 Hims & Hers,ashby,True,142,0,
 Luminai,ashby,True,15,0,
 Lyra Health,ashby,True,0,0,
-OpenAI,ashby,True,875,0,
 Snowflake,ashby,True,390,0,
+OpenAI,ashby,True,875,0,
 Snyk,ashby,True,32,0,
 Vanta,ashby,True,37,0,
-Himalayas US Remote,himalayas,True,57,0,
 Wiz,ashby,True,0,0,
 Zapier,ashby,True,1,0,
-Himalayas US Remote,himalayas,True,58,0,
+Himalayas US Remote,himalayas,True,61,0,
+Himalayas US Remote,himalayas,True,61,0,
 ZeroRFI,ashby,True,3,0,
 Acquia,greenhouse,True,0,0,
 Alma,greenhouse,False,0,0,HTTP Error 404: Not Found
-Brightcore Energy,greenhouse,True,0,0,
 Brex,greenhouse,True,0,0,
-C3 AI,greenhouse,True,0,0,
+Brightcore Energy,greenhouse,True,0,0,
 Calendly,greenhouse,True,0,0,
+C3 AI,greenhouse,True,0,0,
 CannonDesign,greenhouse,True,0,0,
 CarGurus,greenhouse,True,0,0,
 Coveo,greenhouse,True,0,0,
 Cloudflare,greenhouse,True,0,0,
-Databricks,greenhouse,True,0,0,
 Elastic,greenhouse,True,0,0,
+Databricks,greenhouse,True,0,0,
 Hatch,greenhouse,True,0,0,
 Headspace,greenhouse,False,0,0,HTTP Error 404: Not Found
 Formlabs,greenhouse,True,1,1,
@@ -170,288 +170,288 @@ kuraoncology,greenhouse,True,0,0,
 LaunchDarkly,greenhouse,True,0,0,
 locusrobotics,greenhouse,True,0,0,
 Mercury,greenhouse,True,0,0,
-mongodb,greenhouse,True,0,0,
 Muck Rack,greenhouse,True,0,0,
+mongodb,greenhouse,True,0,0,
 NPR,greenhouse,True,0,0,
-okta,greenhouse,True,0,0,
 Salsify,greenhouse,True,0,0,
-SharkNinja,greenhouse,True,0,0,
+okta,greenhouse,True,0,0,
 SmartBear,greenhouse,True,0,0,
+SharkNinja,greenhouse,True,0,0,
 Smartsheet,greenhouse,True,0,0,
 Sourcegraph,greenhouse,True,0,0,
 Tripadvisor,greenhouse,True,0,0,
 Stripe,greenhouse,True,0,0,
-Vercel,greenhouse,True,0,0,
 Webflow,greenhouse,True,0,0,
+Vercel,greenhouse,True,0,0,
 Zocdoc,greenhouse,True,0,0,
 zoominfo,greenhouse,True,0,0,
 Brighton Jones,lever,True,35,0,
 Catalant,lever,True,8,0,
-Aledade,lever,True,89,0,
 Coda,lever,True,22,0,
+Aledade,lever,True,89,0,
 eGenesis,lever,True,13,0,
 ezCater,lever,False,0,0,HTTP Error 404: Not Found
-Immuta,lever,True,6,0,
 LevelUp,lever,True,12,0,
-Included Health,lever,True,23,0,
+Immuta,lever,True,6,0,
+Commonwealth Fusion Systems,lever,True,134,0,
 Massachusetts Institute of Technology,lever,True,0,0,
 Mistral AI,lever,False,0,0,HTTP Error 404: Not Found
 Rillet,lever,False,0,0,HTTP Error 404: Not Found
 Ro,lever,True,48,0,
-Scholar Rock,lever,True,26,0,
-Commonwealth Fusion Systems,lever,True,134,0,
-Spectrum,lever,False,0,0,HTTP Error 404: Not Found
 Sonatype,lever,True,16,0,
-Whoop,lever,True,0,0,
-Armory,ashby,True,5,0,
-ARQ,ashby,True,41,0,
-arqu,ashby,False,0,0,HTTP Error 404: Not Found
-Arrakis Finance,ashby,False,0,0,HTTP Error 404: Not Found
+Scholar Rock,lever,True,26,0,
+Spectrum,lever,False,0,0,HTTP Error 404: Not Found
 Woodard & Curran,lever,True,71,0,
-Array Behavioral Care,ashby,True,22,0,
-Artemis,ashby,True,28,0,
-Artemis,ashby,False,0,0,HTTP Error 404: Not Found
-Arthur Robotics,ashby,True,2,0,
-Articul8,ashby,True,20,0,
-"Artificial Analysis, Inc.",ashby,True,18,0,
-Artisan,ashby,True,4,0,
-Artsy,ashby,True,14,0,
-Ascertain,ashby,True,4,0,
-Ashby,ashby,True,52,0,
-ashby-embed-demo-org,ashby,True,9,0,
-Asimov,ashby,True,11,0,
-"Agresta, Storms & O’Leary, PC",ashby,True,4,0,
-Aspora,ashby,True,0,0,
-Assembled,ashby,True,20,0,
-Assembly,ashby,True,4,0,
+Casap,ashby,False,0,0,HTTP Error 404: Not Found
+Whoop,lever,True,0,0,
+Casca,ashby,True,6,0,
+Cascade,ashby,False,0,0,HTTP Error 404: Not Found
+Casium,ashby,True,0,0,
+Castle,ashby,True,2,0,
+Castleton Tower,ashby,True,6,0,
+Catalog,ashby,True,2,0,
+Catch,ashby,True,0,0,
+Catchafire,ashby,True,0,0,
+Category Labs,ashby,True,0,0,
+Catena,ashby,False,0,0,HTTP Error 404: Not Found
+Catio,ashby,True,0,0,
+Causaly,ashby,True,12,0,
+Cambridge Boston Alignment Initiative,ashby,True,6,0,
+Included Health,lever,True,23,0,
+Carolina Complete Health Network,ashby,True,1,0,
+Cedar,ashby,False,0,0,HTTP Error 404: Not Found
+Cellular Intelligence,ashby,True,1,0,
+Centari,ashby,True,6,0,
+Centivo,ashby,True,2,0,
+"Certifid, Inc",ashby,True,3,0,
+CertifyOS,ashby,True,18,0,
+Certn,ashby,False,0,0,HTTP Error 404: Not Found
+Cerve Global Ltd,ashby,True,1,0,
+Chai Discovery,ashby,True,24,0,
+Chainalysis,ashby,True,53,0,
+Chalk,ashby,True,21,0,
+Chalkboard,ashby,True,0,0,
+Chamber,ashby,True,0,0,
+Change.org,ashby,True,5,0,
+Chapter,ashby,True,0,0,
+Character.AI,ashby,True,0,0,
+Charge Robotics,ashby,True,15,0,
+Chatbase,ashby,True,15,0,
+Check Technologies,ashby,True,15,0,
+Checkatrade,ashby,True,17,0,
+Checkly,ashby,True,2,0,
+Cheiron,ashby,True,24,0,
+Chestnut,ashby,True,4,0,
+Chief,ashby,True,3,0,
+Chili Piper,ashby,True,2,0,
+Chimera Investment Corporation,ashby,True,0,0,
+Choco,ashby,False,0,0,HTTP Error 404: Not Found
+Chord,ashby,True,0,0,
+Chromatic,ashby,True,4,0,
+Chronosphere,ashby,False,0,0,HTTP Error 404: Not Found
+Cinder,ashby,True,9,0,
+Circle Health,ashby,False,0,0,HTTP Error 404: Not Found
+CircuitHub,ashby,True,13,0,
+Circular Economy Systems,ashby,True,8,0,
+Ciro,ashby,False,0,0,HTTP Error 404: Not Found
+Citadel AI,ashby,True,1,0,
+Citizen,ashby,True,9,0,
+CivilGrid,ashby,True,7,0,
+Claim Health,ashby,True,10,0,
+ClaimSorted,ashby,True,19,0,
+Clair,ashby,True,7,0,
+Clarion,ashby,True,10,0,
+ClarityPay,ashby,True,19,0,
+Clarity,ashby,False,0,0,HTTP Error 404: Not Found
+Clarium,ashby,True,9,0,
+Clasp,ashby,True,1,0,
+ClassDojo,ashby,True,13,0,
+Clay Labs,ashby,True,54,0,
+clearalpha,ashby,True,0,0,
+ClearBank,ashby,True,7,0,
+Clearco,ashby,True,3,0,
+Clera,ashby,True,231,0,
+Cleric,ashby,False,0,0,HTTP Error 404: Not Found
+"Clerky, Inc.",ashby,False,0,0,HTTP Error 404: Not Found
+Clever,ashby,False,0,0,HTTP Error 404: Not Found
+Climate Finance Solutions,ashby,True,7,0,
+Climatiq,ashby,True,0,0,
+Clinically AI,ashby,True,6,0,
+Clipboard,ashby,True,29,0,
+Cloaked,ashby,True,12,0,
+Close,ashby,True,1,0,
+Closetamerica,ashby,True,0,0,
+Cloud9,ashby,False,0,0,HTTP Error 404: Not Found
+CloudKitchens,ashby,True,0,0,
+Cloudscaler,ashby,True,9,0,
+CloudTrucks,ashby,False,0,0,HTTP Error 404: Not Found
+CloudZero,ashby,True,12,0,
+Clove,ashby,False,0,0,HTTP Error 404: Not Found
+Clover Sonoma,ashby,True,8,0,
+Clubhouse,ashby,True,4,0,
+Cluely,ashby,True,4,0,
+Coactive AI,ashby,True,0,0,
+Coalesce,ashby,True,4,0,
+Coastal Community Bank,ashby,True,5,0,
+Cobot,ashby,True,23,0,
+Coco,ashby,True,17,0,
+Cocoon,ashby,True,0,0,
+Codat,ashby,True,7,0,
+Code Metal,ashby,True,44,0,
+Coder,ashby,True,21,0,
+CodeRabbit,ashby,True,53,0,
+Codes Health,ashby,True,21,0,
+Codex,ashby,True,7,0,
+Coefficient Giving,ashby,True,3,0,
+Coframe,ashby,True,8,0,
+Cogent Security,ashby,True,58,0,
+Cognition,ashby,True,189,0,
+Cohen Immigration Law,ashby,True,0,0,
+Coinflow,ashby,True,16,0,
+CoinTracker,ashby,True,3,0,
+Coinhako,ashby,False,0,0,HTTP Error 404: Not Found
+Cold Start Ventures,ashby,False,0,0,HTTP Error 404: Not Found
+Colonist,ashby,True,1,0,
+Collective,ashby,True,24,0,
+Column,ashby,True,27,0,
+Column Tax,ashby,False,0,0,HTTP Error 404: Not Found
+Comfy,ashby,True,13,0,
+Comity,ashby,True,0,0,
+Common Room,ashby,False,0,0,HTTP Error 404: Not Found
+Commons,ashby,True,1,0,
+Commure,ashby,True,63,0,
+Compa,ashby,True,3,0,
+Stealth-mode Battery Startup,ashby,True,21,0,
+Company.ai,ashby,True,0,0,
+Compass Surgical Partners,ashby,True,34,0,
+Complement,ashby,False,0,0,HTTP Error 404: Not Found
+Complete,ashby,True,6,0,
+Composio,ashby,True,18,0,
+"Compound Planning, Inc.",ashby,True,5,0,
+Comprehensive,ashby,False,0,0,HTTP Error 404: Not Found
+CompScience,ashby,True,2,0,
+comstruct ICT,ashby,True,6,0,
+Comulate,ashby,False,0,0,HTTP Error 404: Not Found
+Comun,ashby,True,3,0,
+Concourse,ashby,True,7,0,
+Condor Software,ashby,True,5,0,
+Conductor,ashby,False,0,0,HTTP Error 404: Not Found
+ConductorAI,ashby,True,8,0,
+Conduit,ashby,True,1,0,
+Confiant,ashby,True,1,0,
+Confluent,ashby,True,0,0,
+Connectly Inc,ashby,True,5,0,
+Conscious Talent,ashby,False,0,0,HTTP Error 404: Not Found
+Console,ashby,True,0,0,
+Conquest,ashby,True,3,0,
+Constructor,ashby,True,37,0,
+Continue,ashby,False,0,0,HTTP Error 404: Not Found
+Context,ashby,False,0,0,HTTP Error 404: Not Found
+Contoro Inc.,ashby,True,16,0,
+Contra,ashby,True,7,0,
+Conveo.ai,ashby,True,35,0,
+Conversion,ashby,True,13,0,
+Convex,ashby,True,8,0,
+Convey (formerly Message Broadcast),ashby,True,3,0,
+Copilot Money,ashby,True,1,0,
+Coral AI,ashby,True,8,0,
+Coram AI,ashby,True,33,0,
+coreflow,ashby,False,0,0,HTTP Error 404: Not Found
+Core of the Heart,ashby,False,0,0,HTTP Error 404: Not Found
+CorePlan,ashby,True,12,0,
 Lyra Health,lever,True,444,0,
-Assort Health,ashby,True,31,0,
-Assured,ashby,True,43,0,
-Assured,ashby,True,6,0,
-Astera Institute,ashby,True,48,0,
-Astra,ashby,True,6,0,
-Astral,ashby,False,0,0,HTTP Error 404: Not Found
-Astro Mechanica,ashby,True,50,0,
-Astrocade,ashby,True,8,0,
-Astronomer,ashby,True,13,0,
-Atalanta,ashby,True,7,0,
-Ataraxis AI,ashby,True,15,0,
-ATG,ashby,True,7,0,
-Athena Actuarial Consulting,ashby,True,0,0,
-Atlan,ashby,True,6,0,
-Atlas,ashby,True,9,0,
-Atlas Oncology Partners,ashby,True,9,0,
-Atlas Residential,ashby,True,2,0,
-AtoB,ashby,True,9,0,
-Atomic,ashby,True,4,0,
-Atomic Industries,ashby,True,0,0,
-Atomic Semi,ashby,False,0,0,HTTP Error 404: Not Found
-Atominvest,ashby,True,14,1,
-Atria,ashby,False,0,0,HTTP Error 404: Not Found
-Atrix AI,ashby,True,1,0,
-Atropos Health,ashby,True,2,0,
-Attention Engineering,ashby,True,2,0,
-Atticus,ashby,True,24,0,
-Attio,ashby,True,25,0,
-Auctor,ashby,True,11,0,
-Audacious Ventures,ashby,True,0,0,
-Audiohook,ashby,True,11,0,
-Augur Initiative Ltd,ashby,True,3,0,
-August,ashby,True,18,0,
-August Health,ashby,True,4,0,
-Augustus,ashby,True,8,0,
-Aurelian,ashby,True,7,0,
-Auror,ashby,True,9,0,
-Aurora Solar,ashby,True,2,0,
-"Automat, Inc.",ashby,True,6,0,
-Autoscience,ashby,True,5,0,
-Avantos AI,ashby,True,17,0,
-Aven,ashby,True,10,0,
-Aviator,ashby,False,0,0,HTTP Error 404: Not Found
-Avid4 Adventure,ashby,True,11,0,
-Avida,ashby,True,3,0,
-Avoca,ashby,True,8,0,
-Away,ashby,True,13,0,
-Axel,ashby,True,1,0,
-Axelera AI,ashby,True,29,0,
-Axiom,ashby,False,0,0,HTTP Error 404: Not Found
-Axiom,ashby,True,1,0,
-Axiom,ashby,True,9,0,
-Axion,ashby,True,25,0,
-Axle Energy,ashby,True,17,0,
-Baba,ashby,True,14,0,
-Babbel,ashby,True,17,0,
-Backflip,ashby,True,1,0,
-Back Market,ashby,True,25,0,
-Backpack,ashby,False,0,0,HTTP Error 404: Not Found
-Bankjoy,ashby,True,7,0,
-Barkbus,ashby,True,15,0,
-Barnes & Thornburg LLP,ashby,True,166,0,
-Barti,ashby,True,1,0,
-Basata Inc,ashby,True,5,0,
-Base,ashby,False,0,0,HTTP Error 404: Not Found
-Base Operations,ashby,True,4,0,
-Base Power Company,ashby,True,211,0,
-Basecamp Research,ashby,True,10,0,
-Baseten,ashby,True,116,0,
-Basic Capital,ashby,True,12,0,
-Basis AI,ashby,True,44,0,
-Bastion,ashby,True,5,0,
-Baton,ashby,True,2,0,
-"Bayesian Health, Inc.",ashby,True,4,0,
-Beach Bum,ashby,True,1,0,
-Beacon AI,ashby,True,17,0,
-Beacons,ashby,True,0,0,
-Beacon Software,ashby,False,0,0,HTTP Error 404: Not Found
-Beam,ashby,False,0,0,HTTP Error 404: Not Found
-Beamery,ashby,True,8,0,
-Beam Impact,ashby,True,3,0,
-Bedrock Data,ashby,False,0,0,HTTP Error 404: Not Found
-Bedrock Ocean Exploration,ashby,True,3,0,
-Believer,ashby,True,1,0,
-bem,ashby,True,2,0,
-Ben,ashby,True,6,0,
-Benepass,ashby,True,2,0,
-Benevity,ashby,True,25,0,
-Bento Setup Sandbox,ashby,True,0,0,
-Beside,ashby,False,0,0,HTTP Error 404: Not Found
-Bespoke Labs,ashby,True,4,0,
-Bestow,ashby,True,7,0,
-Better Mortgage,ashby,True,3,0,
-Bettermile,ashby,True,2,0,
-BetterUp,ashby,True,8,0,
-Bevel,ashby,True,5,0,
-Bhblasted,ashby,False,0,0,HTTP Error 404: Not Found
-Biconomy,ashby,False,0,0,HTTP Error 404: Not Found
-Bifrost AI,ashby,False,0,0,HTTP Error 404: Not Found
-Bigger Games,ashby,True,7,0,
-Billie,ashby,True,1,0,
-billups,ashby,True,17,0,
-Binalyze,ashby,True,0,0,
-Binance,ashby,True,0,0,
-Binti,ashby,True,12,0,
-BIO,ashby,False,0,0,HTTP Error 404: Not Found
-Biofire,ashby,True,1,0,
-Biograph,ashby,True,12,0,
-BIOptimizers,ashby,True,5,0,
-Birdie,ashby,True,4,0,
-Bitstack,ashby,True,2,0,
-Bitvavo,ashby,True,10,0,
-Bjak,ashby,True,1545,0,
-Blackbird Labs Inc,ashby,True,5,0,
-BlackBox Strategies,ashby,True,18,0,
-Blacksmith,ashby,True,17,0,
-Blank Metal,ashby,True,9,0,
-Blaxel,ashby,False,0,0,HTTP Error 404: Not Found
-Bland,ashby,True,14,0,
-Blink Tech Inc,ashby,False,0,0,HTTP Error 404: Not Found
-Blissway Inc.,ashby,True,9,0,
-Block Labs,ashby,True,5,0,
-Bliro GmbH,ashby,True,12,0,
-Blockdaemon,ashby,True,1,0,
-Blockit AI,ashby,True,6,0,
-Blockhouse,ashby,True,2,0,
-Blockstream,ashby,True,44,0,
-Blockworks,ashby,True,2,0,
-Blooming Health,ashby,True,5,0,
-Blossom Health,ashby,True,7,0,
-Blowhammer,ashby,False,0,0,HTTP Error 404: Not Found
-Bloxd,ashby,True,0,0,
-Blue AI,ashby,False,0,0,HTTP Error 404: Not Found
-Blue Energy,ashby,True,21,0,
-Blueberry Pediatrics,ashby,True,7,0,
-BlueDot Impact,ashby,True,5,0,
-Blumen Systems,ashby,True,2,0,
-Boam AI,ashby,False,0,0,HTTP Error 404: Not Found
-Body & Soul Studios,ashby,True,5,0,
-Bold.org,ashby,True,0,0,
-Bolt,ashby,True,0,0,
-Bolt Farm Treehouse,ashby,True,21,0,
-Boom,ashby,True,4,0,
-Boomi,ashby,True,0,0,
-"Boon Technologies, Inc.",ashby,True,0,0,
-Boost,ashby,True,0,0,
-Boosters,ashby,True,10,0,
-Botanic Tonics,ashby,True,1,0,
-BotCrew,ashby,False,0,0,HTTP Error 404: Not Found
-Bounce,ashby,True,8,0,
-Braiins,ashby,True,5,0,
-Brain Co.,ashby,True,40,0,
-Brainly,ashby,True,1,0,
-Braintrust,ashby,True,41,0,
-Brale,ashby,True,2,0,
-"Branch Financial, LLC",ashby,True,5,0,
-Breadcrumb,ashby,True,4,0,
-Breadwinner,ashby,True,0,0,
-Breaker,ashby,True,3,0,
-Bree,ashby,True,11,0,
-Brelle,ashby,True,6,0,
-Brellium,ashby,True,5,0,
-Bretton AI,ashby,True,4,0,
-Bridger,ashby,False,0,0,HTTP Error 404: Not Found
-Brighterly,ashby,False,0,0,HTTP Error 404: Not Found
-Brightstar.AI,ashby,False,0,0,HTTP Error 404: Not Found
-brightwheel,ashby,True,20,0,
-Brigit,ashby,True,10,0,
-Brimstone,ashby,True,2,0,
-Brisk Teaching,ashby,True,1,0,
-BRINC,ashby,True,28,0,
-Broccoli AI,ashby,True,17,0,
-Brookwood,ashby,True,0,0,
-Browserbase,ashby,False,0,0,HTTP Error 404: Not Found
-Sevaro - Physician/Clinical Roles,ashby,True,7,0,
-Bubble,ashby,True,1,0,
-Buffer,ashby,True,2,0,
-Build Technologies,ashby,True,8,0,
-Build AI,ashby,True,7,0,
-Builder Prime,ashby,True,0,0,
-Buildlinx GmbH,ashby,True,1,0,
-Buildout,ashby,True,0,0,
-Fern,ashby,False,0,0,HTTP Error 404: Not Found
-Bullpen Talent,ashby,True,2,0,
-Bumble,ashby,True,0,0,
-Bunny,ashby,True,1,0,
-bunch,ashby,True,29,0,
-Bureau,ashby,True,18,0,
-Burkland Associates,ashby,True,4,0,
-BusPatrol,ashby,True,29,0,
-ButterflyMX,ashby,True,7,0,
-Button Labs,ashby,False,0,0,HTTP Error 404: Not Found
-Bynder,ashby,True,27,0,
-Cache,ashby,True,0,0,
-C1,ashby,True,18,0,
-Cadre,ashby,True,0,0,
-CADRE GOVERNMENT SOLUTIONS,ashby,True,1,0,
-Calder,ashby,True,8,0,
-Camber,ashby,True,7,0,
-Cambio AI Inc.,ashby,True,8,0,
-Cambium,ashby,True,2,0,
-Cambly,ashby,True,8,0,
-Campfire,ashby,True,41,0,
-Campus,ashby,True,24,0,
-Camunda,ashby,True,45,0,
-CanadaVisa,ashby,True,7,0,
-Canals,ashby,True,20,0,
-candidate fyi,ashby,True,1,0,
-Candid Health,ashby,True,26,0,
-Candid Intelligence,ashby,True,7,0,
-Canopy,ashby,True,0,0,
-Cantina,ashby,True,22,0,
-Capchase,ashby,True,10,0,
-Capi Money,ashby,False,0,0,HTTP Error 404: Not Found
-Cape,ashby,True,28,0,
-Capsule,ashby,True,4,0,
-Cardless,ashby,True,18,0,
-Trengo,ashby,True,8,0,
-Careway Health,ashby,True,3,0,
-Cargado,ashby,False,0,0,HTTP Error 404: Not Found
-cargo.one,ashby,True,0,0,
-Caribou,ashby,True,0,0,
-CARIAN,ashby,True,28,0,
-Jinba.io,ashby,False,0,0,HTTP Error 404: Not Found
-Carrara,ashby,True,0,0,
-Cartesia,ashby,True,23,0,
-Caruso,ashby,True,6,0,
-Carwow,ashby,True,48,0,
-Cloud Accountant Staffing,ashby,True,8,0,
-Casa,ashby,True,30,0,
+Corgi Insurance,ashby,False,0,0,HTTP Error 404: Not Found
+Corridor,ashby,False,0,0,HTTP Error 404: Not Found
+Cortea AI,ashby,True,12,0,
+Corti,ashby,True,6,0,
+Cosine,ashby,True,7,0,
+Cosmic Robotics,ashby,True,7,0,
+cosmos GmbH,ashby,False,0,0,HTTP Error 404: Not Found
+Council Capital,ashby,True,4,0,
+Counsel Health,ashby,True,6,0,
+Count,ashby,False,0,0,HTTP Error 404: Not Found
+Counterpart,ashby,True,0,0,
+CourseCareers,ashby,True,8,0,
+Coverbase,ashby,True,5,0,
+Coverdash,ashby,True,4,0,
+CoW DAO,ashby,True,1,0,
+Coworker.ai,ashby,True,5,0,
+Cracken,ashby,True,7,0,
+Cradle,ashby,True,6,0,
+Craze,ashby,True,1,0,
+Creatify Lab Inc,ashby,True,6,0,
+Credal,ashby,True,6,0,
+CreatorIQ,ashby,True,25,0,
+Credit Genie,ashby,False,0,0,HTTP Error 404: Not Found
+Crete Professionals Alliance,ashby,False,0,0,HTTP Error 404: Not Found
+CrewBloom,ashby,False,0,0,HTTP Error 404: Not Found
+Company name,ashby,True,64,0,
+Crisp,ashby,True,15,0,
+Crisp,ashby,False,0,0,HTTP Error 404: Not Found
+Critical Energy,ashby,True,11,0,
+Crosby,ashby,True,24,0,
+crossjoin-solutions,ashby,True,12,0,
+Crunchbase (Lever),ashby,False,0,0,HTTP Error 404: Not Found
+Crusoe,ashby,True,238,0,
+Crux,ashby,True,17,0,
+Cryptio,ashby,True,0,0,
+Cside,ashby,False,0,0,HTTP Error 404: Not Found
+CTGT,ashby,True,3,0,
+Cube,ashby,True,4,0,
+CUBE,ashby,True,16,0,
+Cubic³,ashby,True,10,0,
+Cubist,ashby,False,0,0,HTTP Error 404: Not Found
+Cuesta Partners,ashby,True,10,0,
+Curie,ashby,False,0,0,HTTP Error 404: Not Found
+Curated,ashby,True,2,0,
+Curri,ashby,True,34,0,
+CuspAI,ashby,True,25,0,
+Customuse,ashby,True,1,0,
+Cyberhaven,ashby,True,24,0,
+CYBRET AI,ashby,False,0,0,HTTP Error 404: Not Found
+Cygnify,ashby,False,0,0,HTTP Error 404: Not Found
+Cylinder Health,ashby,False,0,0,HTTP Error 404: Not Found
+Cyvl,ashby,True,5,0,
+d-Matrix,ashby,True,39,0,
+DailyPay,ashby,True,10,0,
+Dakota,ashby,True,5,0,
+Dandelion Energy,ashby,True,11,0,
+Darwin,ashby,True,6,0,
+Dandy,ashby,True,59,0,
+Darkroom,ashby,True,41,0,
+Dash0,ashby,True,7,0,
+DataGuard,ashby,True,13,0,
+Datatonic,ashby,True,28,0,
+DatologyAI,ashby,True,17,0,
+Datum,ashby,False,0,0,HTTP Error 404: Not Found
+Dave,ashby,True,8,0,
+David AI,ashby,True,23,0,
+David Energy,ashby,True,0,0,
+Davis Technology Management,ashby,True,5,0,
+DayDream,ashby,True,8,0,
+Daydream,ashby,True,0,0,
+dClimate,ashby,False,0,0,HTTP Error 404: Not Found
+DDN,ashby,True,59,0,
+d/dx,ashby,True,0,0,
+Decagon,ashby,True,86,0,
+DealMaker,ashby,True,4,0,
+Decimal,ashby,True,12,0,
+Dedale Intelligence,ashby,True,29,0,
+Deductive AI,ashby,False,0,0,HTTP Error 404: Not Found
+Deel,ashby,False,0,0,HTTP Error 404: Not Found
+Deepgram,ashby,True,37,0,
+DeepJudge,ashby,True,24,0,
+DeepL,ashby,True,6,0,
+DeepSky,ashby,False,0,0,HTTP Error 404: Not Found
+DeepSource,ashby,True,0,0,
+Deeptune,ashby,True,0,0,
+Deeter Analytics,ashby,True,4,0,
+Defense,ashby,True,0,0,
+Defy Security,ashby,True,6,0,
+Delian Alliance Industries,ashby,True,1,0,
+Dehazelabs,ashby,True,2,0,
+Delinea,ashby,True,78,0,
+Deliveroo,ashby,True,13,0,
+Deltia,ashby,False,0,0,HTTP Error 404: Not Found
+Delphi,ashby,False,0,0,HTTP Error 404: Not Found
+Delve,ashby,False,0,0,HTTP Error 404: Not Found

@@ -1,14 +1,14 @@
 {
-  "run_utc": "2027-01-01T03:30:24+00:00",
+  "run_utc": "2027-01-02T03:04:32+00:00",
   "sources_total": 456,
-  "sources_ok": 370,
-  "sources_failed": 86,
-  "raw_jobs": 8927,
-  "eligible": 18,
+  "sources_ok": 351,
+  "sources_failed": 105,
+  "raw_jobs": 7659,
+  "eligible": 17,
   "errors": [
     {
       "name": "Anduril Industries",
-      "error": "Unterminated string starting at: line 1 column 39952834 (char 39952833)"
+      "error": "Unterminated string starting at: line 1 column 39949031 (char 39949030)"
     },
     {
       "name": "Bamboo Health",
@@ -27,11 +27,11 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Miro",
+      "name": "OpenAI",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "OpenAI",
+      "name": "Miro",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -107,14 +107,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Formlabs",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "name": "Benchling",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "name": "Cloudflare",
       "error": "HTTP Error 404: Not Found"
     },
@@ -123,7 +115,11 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "HqO",
+      "name": "Benchling",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Formlabs",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -139,11 +135,11 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Gong",
+      "name": "HqO",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Canva",
+      "name": "Gong",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -155,7 +151,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Calendly",
+      "name": "Canva",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -171,15 +167,19 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "name": "Calendly",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Iterable",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "name": "Aurora",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "Carbon Health",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "name": "Iterable",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -219,159 +219,228 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "arqu",
+      "name": "Casap",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Arrakis Finance",
+      "name": "Cascade",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Artemis",
+      "name": "Catena",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Astral",
+      "name": "Cedar",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Atomic Semi",
+      "name": "Certn",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Atria",
+      "name": "Choco",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Aviator",
+      "name": "Chronosphere",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Axiom",
+      "name": "Circle Health",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Backpack",
+      "name": "Ciro",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Base",
+      "name": "Clarity",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Beacon Software",
+      "name": "Cleric",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Beam",
+      "name": "Clerky, Inc.",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Bedrock Data",
+      "name": "Clever",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Beside",
+      "name": "Cloud9",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Bhblasted",
+      "name": "CloudTrucks",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Biconomy",
+      "name": "Clove",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Bifrost AI",
+      "name": "Coinhako",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "BIO",
+      "name": "Cold Start Ventures",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Blaxel",
+      "name": "Column Tax",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Blink Tech Inc",
+      "name": "Common Room",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Blowhammer",
+      "name": "Complement",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Blue AI",
+      "name": "Comprehensive",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Boam AI",
+      "name": "Comulate",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "BotCrew",
+      "name": "Conductor",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Bridger",
+      "name": "Conscious Talent",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Brighterly",
+      "name": "Continue",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Brightstar.AI",
+      "name": "Context",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Browserbase",
+      "name": "coreflow",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Fern",
+      "name": "Core of the Heart",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Button Labs",
+      "name": "Corgi Insurance",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Capi Money",
+      "name": "Corridor",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Cargado",
+      "name": "cosmos GmbH",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "name": "Jinba.io",
+      "name": "Count",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Credit Genie",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Crete Professionals Alliance",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "CrewBloom",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Crisp",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Crunchbase (Lever)",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cside",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cubist",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Curie",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "CYBRET AI",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cygnify",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cylinder Health",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Datum",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "dClimate",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Deductive AI",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Deel",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "DeepSky",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Deltia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Delphi",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Delve",
       "error": "HTTP Error 404: Not Found"
     }
   ],
   "source_results": [
-    {
-      "employer": "SOCOTEC",
-      "provider": "smartrecruiters",
-      "ok": true,
-      "raw": 1,
-      "matching": 1
-    },
-    {
-      "employer": "PMA Consultants",
-      "provider": "lever",
-      "ok": true,
-      "raw": 35,
-      "matching": 3
-    },
     {
       "employer": "CAI",
       "provider": "lever",
       "ok": true,
       "raw": 91,
       "matching": 0
+    },
+    {
+      "employer": "SOCOTEC",
+      "provider": "smartrecruiters",
+      "ok": true,
+      "raw": 1,
+      "matching": 1
     },
     {
       "employer": "Klaviyo",
@@ -423,13 +492,6 @@
       "matching": 0
     },
     {
-      "employer": "Preload",
-      "provider": "greenhouse",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
       "employer": "Jukebox Health",
       "provider": "greenhouse",
       "ok": true,
@@ -444,10 +506,10 @@
       "matching": 2
     },
     {
-      "employer": "ezCater",
+      "employer": "Preload",
       "provider": "greenhouse",
       "ok": true,
-      "raw": 0,
+      "raw": 1,
       "matching": 0
     },
     {
@@ -456,10 +518,10 @@
       "ok": false,
       "raw": 0,
       "matching": 0,
-      "error": "Unterminated string starting at: line 1 column 39952834 (char 39952833)"
+      "error": "Unterminated string starting at: line 1 column 39949031 (char 39949030)"
     },
     {
-      "employer": "FormativGroup",
+      "employer": "ezCater",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -473,10 +535,17 @@
       "matching": 2
     },
     {
-      "employer": "Verista",
+      "employer": "FormativGroup",
       "provider": "greenhouse",
       "ok": true,
-      "raw": 1,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "AECOM",
+      "provider": "smartrecruiters",
+      "ok": true,
+      "raw": 12,
       "matching": 1
     },
     {
@@ -488,11 +557,11 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Toast",
+      "employer": "Verista",
       "provider": "greenhouse",
       "ok": true,
-      "raw": 0,
-      "matching": 0
+      "raw": 1,
+      "matching": 1
     },
     {
       "employer": "Syner-G",
@@ -500,6 +569,13 @@
       "ok": true,
       "raw": 4,
       "matching": 2
+    },
+    {
+      "employer": "Toast",
+      "provider": "greenhouse",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
     },
     {
       "employer": "Datadog",
@@ -560,6 +636,14 @@
       "matching": 0
     },
     {
+      "employer": "Notion",
+      "provider": "greenhouse",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "employer": "Scale AI",
       "provider": "greenhouse",
       "ok": true,
@@ -574,19 +658,12 @@
       "matching": 0
     },
     {
-      "employer": "Notion",
+      "employer": "OpenAI",
       "provider": "greenhouse",
       "ok": false,
       "raw": 0,
       "matching": 0,
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "AECOM",
-      "provider": "smartrecruiters",
-      "ok": true,
-      "raw": 12,
-      "matching": 1
     },
     {
       "employer": "Miro",
@@ -602,14 +679,6 @@
       "ok": true,
       "raw": 0,
       "matching": 0
-    },
-    {
-      "employer": "OpenAI",
-      "provider": "greenhouse",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "employer": "Ramp",
@@ -642,6 +711,13 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "employer": "Braze",
+      "provider": "greenhouse",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
       "employer": "Asana",
       "provider": "greenhouse",
       "ok": true,
@@ -656,22 +732,7 @@
       "matching": 0
     },
     {
-      "employer": "Braze",
-      "provider": "greenhouse",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
       "employer": "Wiz",
-      "provider": "greenhouse",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Eversource",
       "provider": "greenhouse",
       "ok": false,
       "raw": 0,
@@ -684,6 +745,14 @@
       "ok": true,
       "raw": 0,
       "matching": 0
+    },
+    {
+      "employer": "Eversource",
+      "provider": "greenhouse",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "employer": "Airtable",
@@ -708,13 +777,6 @@
       "matching": 0
     },
     {
-      "employer": "Zero RFI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
       "employer": "Alma",
       "provider": "greenhouse",
       "ok": false,
@@ -723,10 +785,24 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "employer": "Zero RFI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
       "employer": "Pointr",
       "provider": "ashby",
       "ok": true,
       "raw": 12,
+      "matching": 0
+    },
+    {
+      "employer": "WHOOP",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 66,
       "matching": 0
     },
     {
@@ -744,17 +820,17 @@
       "matching": 0
     },
     {
-      "employer": "WHOOP",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 66,
-      "matching": 0
-    },
-    {
       "employer": "Mercury",
       "provider": "ashby",
       "ok": true,
       "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Harvey",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 324,
       "matching": 0
     },
     {
@@ -780,13 +856,6 @@
       "matching": 0
     },
     {
-      "employer": "Harvey",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 324,
-      "matching": 0
-    },
-    {
       "employer": "Clerk",
       "provider": "ashby",
       "ok": true,
@@ -808,19 +877,19 @@
       "matching": 0
     },
     {
-      "employer": "Ramp",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 175,
-      "matching": 0
-    },
-    {
       "employer": "Figma",
       "provider": "ashby",
       "ok": false,
       "raw": 0,
       "matching": 0,
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Ramp",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 175,
+      "matching": 0
     },
     {
       "employer": "Notion",
@@ -871,7 +940,7 @@
       "employer": "ElevenLabs",
       "provider": "ashby",
       "ok": true,
-      "raw": 64,
+      "raw": 63,
       "matching": 0
     },
     {
@@ -896,6 +965,13 @@
       "ok": true,
       "raw": 123,
       "matching": 0
+    },
+    {
+      "employer": "PMA Consultants",
+      "provider": "lever",
+      "ok": true,
+      "raw": 35,
+      "matching": 3
     },
     {
       "employer": "Brex",
@@ -930,13 +1006,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Solar Landscape",
-      "provider": "lever",
-      "ok": true,
-      "raw": 15,
-      "matching": 0
-    },
-    {
       "employer": "Locus Robotics",
       "provider": "lever",
       "ok": false,
@@ -945,20 +1014,11 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Formlabs",
+      "employer": "Solar Landscape",
       "provider": "lever",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Benchling",
-      "provider": "lever",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "raw": 15,
+      "matching": 0
     },
     {
       "employer": "Cloudflare",
@@ -977,7 +1037,15 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "HqO",
+      "employer": "Benchling",
+      "provider": "lever",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Formlabs",
       "provider": "lever",
       "ok": false,
       "raw": 0,
@@ -1009,7 +1077,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Gong",
+      "employer": "HqO",
       "provider": "lever",
       "ok": false,
       "raw": 0,
@@ -1017,7 +1085,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Canva",
+      "employer": "Gong",
       "provider": "lever",
       "ok": false,
       "raw": 0,
@@ -1041,7 +1109,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Calendly",
+      "employer": "Canva",
       "provider": "lever",
       "ok": false,
       "raw": 0,
@@ -1073,6 +1141,22 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "employer": "Calendly",
+      "provider": "lever",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Iterable",
+      "provider": "lever",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "employer": "Aurora",
       "provider": "lever",
       "ok": false,
@@ -1088,27 +1172,11 @@
       "matching": 0
     },
     {
-      "employer": "Carbon Health",
-      "provider": "lever",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "employer": "Ramboll",
       "provider": "smartrecruiters",
       "ok": true,
       "raw": 0,
       "matching": 0
-    },
-    {
-      "employer": "Iterable",
-      "provider": "lever",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "employer": "Bosch",
@@ -1132,18 +1200,18 @@
       "matching": 0
     },
     {
-      "employer": "Visa",
-      "provider": "smartrecruiters",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
       "employer": "Alphabe Insight",
       "provider": "smartrecruiters",
       "ok": true,
       "raw": 2,
       "matching": 2
+    },
+    {
+      "employer": "Visa",
+      "provider": "smartrecruiters",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
     },
     {
       "employer": "WSP",
@@ -1207,6 +1275,14 @@
       "ok": true,
       "raw": 0,
       "matching": 0
+    },
+    {
+      "employer": "Carbon Health",
+      "provider": "lever",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "employer": "The Wonderful Company",
@@ -1281,17 +1357,17 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Benchling",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 54,
-      "matching": 0
-    },
-    {
       "employer": "Carbon Health",
       "provider": "ashby",
       "ok": true,
       "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Benchling",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 54,
       "matching": 0
     },
     {
@@ -1312,7 +1388,7 @@
       "employer": "Formenergy",
       "provider": "ashby",
       "ok": true,
-      "raw": 164,
+      "raw": 163,
       "matching": 0
     },
     {
@@ -1323,17 +1399,17 @@
       "matching": 0
     },
     {
-      "employer": "Handshake",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 82,
-      "matching": 0
-    },
-    {
       "employer": "Hatch",
       "provider": "ashby",
       "ok": true,
       "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Handshake",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 82,
       "matching": 0
     },
     {
@@ -1365,17 +1441,17 @@
       "matching": 0
     },
     {
-      "employer": "OpenAI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 875,
-      "matching": 0
-    },
-    {
       "employer": "Snowflake",
       "provider": "ashby",
       "ok": true,
       "raw": 390,
+      "matching": 0
+    },
+    {
+      "employer": "OpenAI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 875,
       "matching": 0
     },
     {
@@ -1390,13 +1466,6 @@
       "provider": "ashby",
       "ok": true,
       "raw": 37,
-      "matching": 0
-    },
-    {
-      "employer": "Himalayas US Remote",
-      "provider": "himalayas",
-      "ok": true,
-      "raw": 57,
       "matching": 0
     },
     {
@@ -1417,7 +1486,14 @@
       "employer": "Himalayas US Remote",
       "provider": "himalayas",
       "ok": true,
-      "raw": 58,
+      "raw": 61,
+      "matching": 0
+    },
+    {
+      "employer": "Himalayas US Remote",
+      "provider": "himalayas",
+      "ok": true,
+      "raw": 61,
       "matching": 0
     },
     {
@@ -1443,13 +1519,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Brightcore Energy",
-      "provider": "greenhouse",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
       "employer": "Brex",
       "provider": "greenhouse",
       "ok": true,
@@ -1457,7 +1526,7 @@
       "matching": 0
     },
     {
-      "employer": "C3 AI",
+      "employer": "Brightcore Energy",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1465,6 +1534,13 @@
     },
     {
       "employer": "Calendly",
+      "provider": "greenhouse",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "C3 AI",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1499,14 +1575,14 @@
       "matching": 0
     },
     {
-      "employer": "Databricks",
+      "employer": "Elastic",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
       "matching": 0
     },
     {
-      "employer": "Elastic",
+      "employer": "Databricks",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1599,14 +1675,14 @@
       "matching": 0
     },
     {
-      "employer": "mongodb",
+      "employer": "Muck Rack",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
       "matching": 0
     },
     {
-      "employer": "Muck Rack",
+      "employer": "mongodb",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1620,13 +1696,6 @@
       "matching": 0
     },
     {
-      "employer": "okta",
-      "provider": "greenhouse",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
       "employer": "Salsify",
       "provider": "greenhouse",
       "ok": true,
@@ -1634,7 +1703,7 @@
       "matching": 0
     },
     {
-      "employer": "SharkNinja",
+      "employer": "okta",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1642,6 +1711,13 @@
     },
     {
       "employer": "SmartBear",
+      "provider": "greenhouse",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "SharkNinja",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1676,14 +1752,14 @@
       "matching": 0
     },
     {
-      "employer": "Vercel",
+      "employer": "Webflow",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
       "matching": 0
     },
     {
-      "employer": "Webflow",
+      "employer": "Vercel",
       "provider": "greenhouse",
       "ok": true,
       "raw": 0,
@@ -1718,17 +1794,17 @@
       "matching": 0
     },
     {
-      "employer": "Aledade",
-      "provider": "lever",
-      "ok": true,
-      "raw": 89,
-      "matching": 0
-    },
-    {
       "employer": "Coda",
       "provider": "lever",
       "ok": true,
       "raw": 22,
+      "matching": 0
+    },
+    {
+      "employer": "Aledade",
+      "provider": "lever",
+      "ok": true,
+      "raw": 89,
       "matching": 0
     },
     {
@@ -1747,13 +1823,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Immuta",
-      "provider": "lever",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
       "employer": "LevelUp",
       "provider": "lever",
       "ok": true,
@@ -1761,10 +1830,17 @@
       "matching": 0
     },
     {
-      "employer": "Included Health",
+      "employer": "Immuta",
       "provider": "lever",
       "ok": true,
-      "raw": 23,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Commonwealth Fusion Systems",
+      "provider": "lever",
+      "ok": true,
+      "raw": 134,
       "matching": 0
     },
     {
@@ -1798,28 +1874,6 @@
       "matching": 0
     },
     {
-      "employer": "Scholar Rock",
-      "provider": "lever",
-      "ok": true,
-      "raw": 26,
-      "matching": 0
-    },
-    {
-      "employer": "Commonwealth Fusion Systems",
-      "provider": "lever",
-      "ok": true,
-      "raw": 134,
-      "matching": 0
-    },
-    {
-      "employer": "Spectrum",
-      "provider": "lever",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "employer": "Sonatype",
       "provider": "lever",
       "ok": true,
@@ -1827,37 +1881,15 @@
       "matching": 0
     },
     {
-      "employer": "Whoop",
+      "employer": "Scholar Rock",
       "provider": "lever",
       "ok": true,
-      "raw": 0,
+      "raw": 26,
       "matching": 0
     },
     {
-      "employer": "Armory",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "ARQ",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 41,
-      "matching": 0
-    },
-    {
-      "employer": "arqu",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Arrakis Finance",
-      "provider": "ashby",
+      "employer": "Spectrum",
+      "provider": "lever",
       "ok": false,
       "raw": 0,
       "matching": 0,
@@ -1871,21 +1903,7 @@
       "matching": 0
     },
     {
-      "employer": "Array Behavioral Care",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 22,
-      "matching": 0
-    },
-    {
-      "employer": "Artemis",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 28,
-      "matching": 0
-    },
-    {
-      "employer": "Artemis",
+      "employer": "Casap",
       "provider": "ashby",
       "ok": false,
       "raw": 0,
@@ -1893,94 +1911,1123 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Arthur Robotics",
-      "provider": "ashby",
+      "employer": "Whoop",
+      "provider": "lever",
       "ok": true,
-      "raw": 2,
+      "raw": 0,
       "matching": 0
     },
     {
-      "employer": "Articul8",
+      "employer": "Casca",
       "provider": "ashby",
       "ok": true,
-      "raw": 20,
+      "raw": 6,
       "matching": 0
     },
     {
-      "employer": "Artificial Analysis, Inc.",
+      "employer": "Cascade",
       "provider": "ashby",
-      "ok": true,
-      "raw": 18,
-      "matching": 0
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Artisan",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Artsy",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 14,
-      "matching": 0
-    },
-    {
-      "employer": "Ascertain",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Ashby",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 52,
-      "matching": 0
-    },
-    {
-      "employer": "ashby-embed-demo-org",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Asimov",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 11,
-      "matching": 0
-    },
-    {
-      "employer": "Agresta, Storms & O\u2019Leary, PC",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Aspora",
+      "employer": "Casium",
       "provider": "ashby",
       "ok": true,
       "raw": 0,
       "matching": 0
     },
     {
-      "employer": "Assembled",
+      "employer": "Castle",
       "provider": "ashby",
       "ok": true,
-      "raw": 20,
+      "raw": 2,
       "matching": 0
     },
     {
-      "employer": "Assembly",
+      "employer": "Castleton Tower",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Catalog",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "Catch",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Catchafire",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Category Labs",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Catena",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Catio",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Causaly",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 12,
+      "matching": 0
+    },
+    {
+      "employer": "Cambridge Boston Alignment Initiative",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Included Health",
+      "provider": "lever",
+      "ok": true,
+      "raw": 23,
+      "matching": 0
+    },
+    {
+      "employer": "Carolina Complete Health Network",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Cedar",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cellular Intelligence",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Centari",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Centivo",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "Certifid, Inc",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "CertifyOS",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 18,
+      "matching": 0
+    },
+    {
+      "employer": "Certn",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cerve Global Ltd",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Chai Discovery",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 24,
+      "matching": 0
+    },
+    {
+      "employer": "Chainalysis",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 53,
+      "matching": 0
+    },
+    {
+      "employer": "Chalk",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 21,
+      "matching": 0
+    },
+    {
+      "employer": "Chalkboard",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Chamber",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Change.org",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Chapter",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Character.AI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Charge Robotics",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 15,
+      "matching": 0
+    },
+    {
+      "employer": "Chatbase",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 15,
+      "matching": 0
+    },
+    {
+      "employer": "Check Technologies",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 15,
+      "matching": 0
+    },
+    {
+      "employer": "Checkatrade",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 17,
+      "matching": 0
+    },
+    {
+      "employer": "Checkly",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "Cheiron",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 24,
+      "matching": 0
+    },
+    {
+      "employer": "Chestnut",
       "provider": "ashby",
       "ok": true,
       "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Chief",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Chili Piper",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "Chimera Investment Corporation",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Choco",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Chord",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Chromatic",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Chronosphere",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cinder",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 9,
+      "matching": 0
+    },
+    {
+      "employer": "Circle Health",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CircuitHub",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 13,
+      "matching": 0
+    },
+    {
+      "employer": "Circular Economy Systems",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Ciro",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Citadel AI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Citizen",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 9,
+      "matching": 0
+    },
+    {
+      "employer": "CivilGrid",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Claim Health",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 10,
+      "matching": 0
+    },
+    {
+      "employer": "ClaimSorted",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 19,
+      "matching": 0
+    },
+    {
+      "employer": "Clair",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Clarion",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 10,
+      "matching": 0
+    },
+    {
+      "employer": "ClarityPay",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 19,
+      "matching": 0
+    },
+    {
+      "employer": "Clarity",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Clarium",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 9,
+      "matching": 0
+    },
+    {
+      "employer": "Clasp",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "ClassDojo",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 13,
+      "matching": 0
+    },
+    {
+      "employer": "Clay Labs",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 54,
+      "matching": 0
+    },
+    {
+      "employer": "clearalpha",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "ClearBank",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Clearco",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Clera",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 231,
+      "matching": 0
+    },
+    {
+      "employer": "Cleric",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Clerky, Inc.",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Clever",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Climate Finance Solutions",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Climatiq",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Clinically AI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Clipboard",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 29,
+      "matching": 0
+    },
+    {
+      "employer": "Cloaked",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 12,
+      "matching": 0
+    },
+    {
+      "employer": "Close",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Closetamerica",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Cloud9",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CloudKitchens",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Cloudscaler",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 9,
+      "matching": 0
+    },
+    {
+      "employer": "CloudTrucks",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CloudZero",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 12,
+      "matching": 0
+    },
+    {
+      "employer": "Clove",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Clover Sonoma",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Clubhouse",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Cluely",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Coactive AI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Coalesce",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Coastal Community Bank",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Cobot",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 23,
+      "matching": 0
+    },
+    {
+      "employer": "Coco",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 17,
+      "matching": 0
+    },
+    {
+      "employer": "Cocoon",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Codat",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Code Metal",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 44,
+      "matching": 0
+    },
+    {
+      "employer": "Coder",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 21,
+      "matching": 0
+    },
+    {
+      "employer": "CodeRabbit",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 53,
+      "matching": 0
+    },
+    {
+      "employer": "Codes Health",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 21,
+      "matching": 0
+    },
+    {
+      "employer": "Codex",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Coefficient Giving",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Coframe",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Cogent Security",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 58,
+      "matching": 0
+    },
+    {
+      "employer": "Cognition",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 189,
+      "matching": 0
+    },
+    {
+      "employer": "Cohen Immigration Law",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Coinflow",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 16,
+      "matching": 0
+    },
+    {
+      "employer": "CoinTracker",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Coinhako",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cold Start Ventures",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Colonist",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Collective",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 24,
+      "matching": 0
+    },
+    {
+      "employer": "Column",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 27,
+      "matching": 0
+    },
+    {
+      "employer": "Column Tax",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Comfy",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 13,
+      "matching": 0
+    },
+    {
+      "employer": "Comity",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Common Room",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Commons",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Commure",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 63,
+      "matching": 0
+    },
+    {
+      "employer": "Compa",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Stealth-mode Battery Startup",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 21,
+      "matching": 0
+    },
+    {
+      "employer": "Company.ai",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Compass Surgical Partners",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 34,
+      "matching": 0
+    },
+    {
+      "employer": "Complement",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Complete",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Composio",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 18,
+      "matching": 0
+    },
+    {
+      "employer": "Compound Planning, Inc.",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Comprehensive",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CompScience",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "comstruct ICT",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Comulate",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Comun",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Concourse",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Condor Software",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Conductor",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "ConductorAI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Conduit",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Confiant",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Confluent",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Connectly Inc",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Conscious Talent",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Console",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Conquest",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Constructor",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 37,
+      "matching": 0
+    },
+    {
+      "employer": "Continue",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Context",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Contoro Inc.",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 16,
+      "matching": 0
+    },
+    {
+      "employer": "Contra",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Conveo.ai",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 35,
+      "matching": 0
+    },
+    {
+      "employer": "Conversion",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 13,
+      "matching": 0
+    },
+    {
+      "employer": "Convex",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Convey (formerly Message Broadcast)",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 3,
+      "matching": 0
+    },
+    {
+      "employer": "Copilot Money",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Coral AI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Coram AI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 33,
+      "matching": 0
+    },
+    {
+      "employer": "coreflow",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Core of the Heart",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CorePlan",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 12,
       "matching": 0
     },
     {
@@ -1991,42 +3038,7 @@
       "matching": 0
     },
     {
-      "employer": "Assort Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 31,
-      "matching": 0
-    },
-    {
-      "employer": "Assured",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 43,
-      "matching": 0
-    },
-    {
-      "employer": "Assured",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Astera Institute",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 48,
-      "matching": 0
-    },
-    {
-      "employer": "Astra",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Astral",
+      "employer": "Corgi Insurance",
       "provider": "ashby",
       "ok": false,
       "raw": 0,
@@ -2034,105 +3046,195 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Astro Mechanica",
+      "employer": "Corridor",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cortea AI",
       "provider": "ashby",
       "ok": true,
-      "raw": 50,
+      "raw": 12,
       "matching": 0
     },
     {
-      "employer": "Astrocade",
+      "employer": "Corti",
       "provider": "ashby",
       "ok": true,
-      "raw": 8,
+      "raw": 6,
       "matching": 0
     },
     {
-      "employer": "Astronomer",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 13,
-      "matching": 0
-    },
-    {
-      "employer": "Atalanta",
+      "employer": "Cosine",
       "provider": "ashby",
       "ok": true,
       "raw": 7,
       "matching": 0
     },
     {
-      "employer": "Ataraxis AI",
+      "employer": "Cosmic Robotics",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "cosmos GmbH",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Council Capital",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Counsel Health",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Count",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Counterpart",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "CourseCareers",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 8,
+      "matching": 0
+    },
+    {
+      "employer": "Coverbase",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Coverdash",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "CoW DAO",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Coworker.ai",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Cracken",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "Cradle",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Craze",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Creatify Lab Inc",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Credal",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "CreatorIQ",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 25,
+      "matching": 0
+    },
+    {
+      "employer": "Credit Genie",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Crete Professionals Alliance",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CrewBloom",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Company name",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 64,
+      "matching": 0
+    },
+    {
+      "employer": "Crisp",
       "provider": "ashby",
       "ok": true,
       "raw": 15,
       "matching": 0
     },
     {
-      "employer": "ATG",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Athena Actuarial Consulting",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Atlan",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Atlas",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Atlas Oncology Partners",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Atlas Residential",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "AtoB",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Atomic",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Atomic Industries",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Atomic Semi",
+      "employer": "Crisp",
       "provider": "ashby",
       "ok": false,
       "raw": 0,
@@ -2140,155 +3242,28 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Atominvest",
+      "employer": "Critical Energy",
       "provider": "ashby",
       "ok": true,
-      "raw": 14,
-      "matching": 1
-    },
-    {
-      "employer": "Atria",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Atrix AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
+      "raw": 11,
       "matching": 0
     },
     {
-      "employer": "Atropos Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Attention Engineering",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Atticus",
+      "employer": "Crosby",
       "provider": "ashby",
       "ok": true,
       "raw": 24,
       "matching": 0
     },
     {
-      "employer": "Attio",
+      "employer": "crossjoin-solutions",
       "provider": "ashby",
       "ok": true,
-      "raw": 25,
+      "raw": 12,
       "matching": 0
     },
     {
-      "employer": "Auctor",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 11,
-      "matching": 0
-    },
-    {
-      "employer": "Audacious Ventures",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Audiohook",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 11,
-      "matching": 0
-    },
-    {
-      "employer": "Augur Initiative Ltd",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
-      "employer": "August",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 18,
-      "matching": 0
-    },
-    {
-      "employer": "August Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Augustus",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Aurelian",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Auror",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Aurora Solar",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Automat, Inc.",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Autoscience",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Avantos AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 17,
-      "matching": 0
-    },
-    {
-      "employer": "Aven",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 10,
-      "matching": 0
-    },
-    {
-      "employer": "Aviator",
+      "employer": "Crunchbase (Lever)",
       "provider": "ashby",
       "ok": false,
       "raw": 0,
@@ -2296,937 +3271,230 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Avid4 Adventure",
+      "employer": "Crusoe",
       "provider": "ashby",
       "ok": true,
-      "raw": 11,
+      "raw": 238,
       "matching": 0
     },
     {
-      "employer": "Avida",
+      "employer": "Crux",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 17,
+      "matching": 0
+    },
+    {
+      "employer": "Cryptio",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Cside",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "CTGT",
       "provider": "ashby",
       "ok": true,
       "raw": 3,
       "matching": 0
     },
     {
-      "employer": "Avoca",
+      "employer": "Cube",
       "provider": "ashby",
       "ok": true,
-      "raw": 8,
+      "raw": 4,
       "matching": 0
     },
     {
-      "employer": "Away",
+      "employer": "CUBE",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 16,
+      "matching": 0
+    },
+    {
+      "employer": "Cubic\u00b3",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 10,
+      "matching": 0
+    },
+    {
+      "employer": "Cubist",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cuesta Partners",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 10,
+      "matching": 0
+    },
+    {
+      "employer": "Curie",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Curated",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "Curri",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 34,
+      "matching": 0
+    },
+    {
+      "employer": "CuspAI",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 25,
+      "matching": 0
+    },
+    {
+      "employer": "Customuse",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Cyberhaven",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 24,
+      "matching": 0
+    },
+    {
+      "employer": "CYBRET AI",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cygnify",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cylinder Health",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Cyvl",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "d-Matrix",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 39,
+      "matching": 0
+    },
+    {
+      "employer": "DailyPay",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 10,
+      "matching": 0
+    },
+    {
+      "employer": "Dakota",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 5,
+      "matching": 0
+    },
+    {
+      "employer": "Dandelion Energy",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 11,
+      "matching": 0
+    },
+    {
+      "employer": "Darwin",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Dandy",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 59,
+      "matching": 0
+    },
+    {
+      "employer": "Darkroom",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 41,
+      "matching": 0
+    },
+    {
+      "employer": "Dash0",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 7,
+      "matching": 0
+    },
+    {
+      "employer": "DataGuard",
       "provider": "ashby",
       "ok": true,
       "raw": 13,
       "matching": 0
     },
     {
-      "employer": "Axel",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Axelera AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 29,
-      "matching": 0
-    },
-    {
-      "employer": "Axiom",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Axiom",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Axiom",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Axion",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 25,
-      "matching": 0
-    },
-    {
-      "employer": "Axle Energy",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 17,
-      "matching": 0
-    },
-    {
-      "employer": "Baba",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 14,
-      "matching": 0
-    },
-    {
-      "employer": "Babbel",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 17,
-      "matching": 0
-    },
-    {
-      "employer": "Backflip",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Back Market",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 25,
-      "matching": 0
-    },
-    {
-      "employer": "Backpack",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bankjoy",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Barkbus",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 15,
-      "matching": 0
-    },
-    {
-      "employer": "Barnes & Thornburg LLP",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 166,
-      "matching": 0
-    },
-    {
-      "employer": "Barti",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Basata Inc",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Base",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Base Operations",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Base Power Company",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 211,
-      "matching": 0
-    },
-    {
-      "employer": "Basecamp Research",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 10,
-      "matching": 0
-    },
-    {
-      "employer": "Baseten",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 116,
-      "matching": 0
-    },
-    {
-      "employer": "Basic Capital",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 12,
-      "matching": 0
-    },
-    {
-      "employer": "Basis AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 44,
-      "matching": 0
-    },
-    {
-      "employer": "Bastion",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Baton",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Bayesian Health, Inc.",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Beach Bum",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Beacon AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 17,
-      "matching": 0
-    },
-    {
-      "employer": "Beacons",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Beacon Software",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Beam",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Beamery",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Beam Impact",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
-      "employer": "Bedrock Data",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bedrock Ocean Exploration",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
-      "employer": "Believer",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "bem",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Ben",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Benepass",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Benevity",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 25,
-      "matching": 0
-    },
-    {
-      "employer": "Bento Setup Sandbox",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Beside",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bespoke Labs",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Bestow",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Better Mortgage",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
-      "employer": "Bettermile",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "BetterUp",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Bevel",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Bhblasted",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Biconomy",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bifrost AI",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bigger Games",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Billie",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "billups",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 17,
-      "matching": 0
-    },
-    {
-      "employer": "Binalyze",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Binance",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Binti",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 12,
-      "matching": 0
-    },
-    {
-      "employer": "BIO",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Biofire",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Biograph",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 12,
-      "matching": 0
-    },
-    {
-      "employer": "BIOptimizers",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Birdie",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Bitstack",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Bitvavo",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 10,
-      "matching": 0
-    },
-    {
-      "employer": "Bjak",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1545,
-      "matching": 0
-    },
-    {
-      "employer": "Blackbird Labs Inc",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "BlackBox Strategies",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 18,
-      "matching": 0
-    },
-    {
-      "employer": "Blacksmith",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 17,
-      "matching": 0
-    },
-    {
-      "employer": "Blank Metal",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Blaxel",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bland",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 14,
-      "matching": 0
-    },
-    {
-      "employer": "Blink Tech Inc",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Blissway Inc.",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 9,
-      "matching": 0
-    },
-    {
-      "employer": "Block Labs",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Bliro GmbH",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 12,
-      "matching": 0
-    },
-    {
-      "employer": "Blockdaemon",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Blockit AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Blockhouse",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Blockstream",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 44,
-      "matching": 0
-    },
-    {
-      "employer": "Blockworks",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Blooming Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Blossom Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Blowhammer",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bloxd",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Blue AI",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Blue Energy",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 21,
-      "matching": 0
-    },
-    {
-      "employer": "Blueberry Pediatrics",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "BlueDot Impact",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Blumen Systems",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Boam AI",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Body & Soul Studios",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Bold.org",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Bolt",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Bolt Farm Treehouse",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 21,
-      "matching": 0
-    },
-    {
-      "employer": "Boom",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Boomi",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Boon Technologies, Inc.",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Boost",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Boosters",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 10,
-      "matching": 0
-    },
-    {
-      "employer": "Botanic Tonics",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "BotCrew",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bounce",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Braiins",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Brain Co.",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 40,
-      "matching": 0
-    },
-    {
-      "employer": "Brainly",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Braintrust",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 41,
-      "matching": 0
-    },
-    {
-      "employer": "Brale",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Branch Financial, LLC",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Breadcrumb",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Breadwinner",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Breaker",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
-      "employer": "Bree",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 11,
-      "matching": 0
-    },
-    {
-      "employer": "Brelle",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 6,
-      "matching": 0
-    },
-    {
-      "employer": "Brellium",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 5,
-      "matching": 0
-    },
-    {
-      "employer": "Bretton AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Bridger",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Brighterly",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Brightstar.AI",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "brightwheel",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 20,
-      "matching": 0
-    },
-    {
-      "employer": "Brigit",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 10,
-      "matching": 0
-    },
-    {
-      "employer": "Brimstone",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Brisk Teaching",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "BRINC",
+      "employer": "Datatonic",
       "provider": "ashby",
       "ok": true,
       "raw": 28,
       "matching": 0
     },
     {
-      "employer": "Broccoli AI",
+      "employer": "DatologyAI",
       "provider": "ashby",
       "ok": true,
       "raw": 17,
       "matching": 0
     },
     {
-      "employer": "Brookwood",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Browserbase",
+      "employer": "Datum",
       "provider": "ashby",
       "ok": false,
       "raw": 0,
@@ -3234,401 +3502,228 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "employer": "Sevaro - Physician/Clinical Roles",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Bubble",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Buffer",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Build Technologies",
+      "employer": "Dave",
       "provider": "ashby",
       "ok": true,
       "raw": 8,
       "matching": 0
     },
     {
-      "employer": "Build AI",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Builder Prime",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Buildlinx GmbH",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Buildout",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Fern",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bullpen Talent",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Bumble",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Bunny",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "bunch",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 29,
-      "matching": 0
-    },
-    {
-      "employer": "Bureau",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 18,
-      "matching": 0
-    },
-    {
-      "employer": "Burkland Associates",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "BusPatrol",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 29,
-      "matching": 0
-    },
-    {
-      "employer": "ButterflyMX",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Button Labs",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Bynder",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 27,
-      "matching": 0
-    },
-    {
-      "employer": "Cache",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "C1",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 18,
-      "matching": 0
-    },
-    {
-      "employer": "Cadre",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "CADRE GOVERNMENT SOLUTIONS",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Calder",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Camber",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Cambio AI Inc.",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Cambium",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 2,
-      "matching": 0
-    },
-    {
-      "employer": "Cambly",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Campfire",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 41,
-      "matching": 0
-    },
-    {
-      "employer": "Campus",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 24,
-      "matching": 0
-    },
-    {
-      "employer": "Camunda",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 45,
-      "matching": 0
-    },
-    {
-      "employer": "CanadaVisa",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Canals",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 20,
-      "matching": 0
-    },
-    {
-      "employer": "candidate fyi",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 1,
-      "matching": 0
-    },
-    {
-      "employer": "Candid Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 26,
-      "matching": 0
-    },
-    {
-      "employer": "Candid Intelligence",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 7,
-      "matching": 0
-    },
-    {
-      "employer": "Canopy",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Cantina",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 22,
-      "matching": 0
-    },
-    {
-      "employer": "Capchase",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 10,
-      "matching": 0
-    },
-    {
-      "employer": "Capi Money",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Cape",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 28,
-      "matching": 0
-    },
-    {
-      "employer": "Capsule",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 4,
-      "matching": 0
-    },
-    {
-      "employer": "Cardless",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 18,
-      "matching": 0
-    },
-    {
-      "employer": "Trengo",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 8,
-      "matching": 0
-    },
-    {
-      "employer": "Careway Health",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 3,
-      "matching": 0
-    },
-    {
-      "employer": "Cargado",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "cargo.one",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Caribou",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "CARIAN",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 28,
-      "matching": 0
-    },
-    {
-      "employer": "Jinba.io",
-      "provider": "ashby",
-      "ok": false,
-      "raw": 0,
-      "matching": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "employer": "Carrara",
-      "provider": "ashby",
-      "ok": true,
-      "raw": 0,
-      "matching": 0
-    },
-    {
-      "employer": "Cartesia",
+      "employer": "David AI",
       "provider": "ashby",
       "ok": true,
       "raw": 23,
       "matching": 0
     },
     {
-      "employer": "Caruso",
+      "employer": "David Energy",
       "provider": "ashby",
       "ok": true,
-      "raw": 6,
+      "raw": 0,
       "matching": 0
     },
     {
-      "employer": "Carwow",
+      "employer": "Davis Technology Management",
       "provider": "ashby",
       "ok": true,
-      "raw": 48,
+      "raw": 5,
       "matching": 0
     },
     {
-      "employer": "Cloud Accountant Staffing",
+      "employer": "DayDream",
       "provider": "ashby",
       "ok": true,
       "raw": 8,
       "matching": 0
     },
     {
-      "employer": "Casa",
+      "employer": "Daydream",
       "provider": "ashby",
       "ok": true,
-      "raw": 30,
+      "raw": 0,
       "matching": 0
+    },
+    {
+      "employer": "dClimate",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "DDN",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 59,
+      "matching": 0
+    },
+    {
+      "employer": "d/dx",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Decagon",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 86,
+      "matching": 0
+    },
+    {
+      "employer": "DealMaker",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Decimal",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 12,
+      "matching": 0
+    },
+    {
+      "employer": "Dedale Intelligence",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 29,
+      "matching": 0
+    },
+    {
+      "employer": "Deductive AI",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Deel",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Deepgram",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 37,
+      "matching": 0
+    },
+    {
+      "employer": "DeepJudge",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 24,
+      "matching": 0
+    },
+    {
+      "employer": "DeepL",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "DeepSky",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "DeepSource",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Deeptune",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Deeter Analytics",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 4,
+      "matching": 0
+    },
+    {
+      "employer": "Defense",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 0,
+      "matching": 0
+    },
+    {
+      "employer": "Defy Security",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 6,
+      "matching": 0
+    },
+    {
+      "employer": "Delian Alliance Industries",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 1,
+      "matching": 0
+    },
+    {
+      "employer": "Dehazelabs",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 2,
+      "matching": 0
+    },
+    {
+      "employer": "Delinea",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 78,
+      "matching": 0
+    },
+    {
+      "employer": "Deliveroo",
+      "provider": "ashby",
+      "ok": true,
+      "raw": 13,
+      "matching": 0
+    },
+    {
+      "employer": "Deltia",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Delphi",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "employer": "Delve",
+      "provider": "ashby",
+      "ok": false,
+      "raw": 0,
+      "matching": 0,
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "employer_watchlist_size": 664,
@@ -3638,9 +3733,9 @@
   "catalog_priority_selected": 81,
   "catalog_rotation_selected": 250,
   "catalog_extra_pool": 9799,
-  "application_links_checked": 18,
+  "application_links_checked": 17,
   "expired_links_removed": 0,
-  "application_pages_accessible": 13,
+  "application_pages_accessible": 12,
   "application_links_unverified": 5,
   "last_week_posted_or_updated": 1,
   "first_published_week_ats": 1,
